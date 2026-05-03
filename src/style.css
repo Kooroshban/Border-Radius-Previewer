@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-*: initial;
+
+  --color-bg-100: #1e293b;
+  --color-bg-200: #0f172a;
+  --color-bg-300: #0f172a;
+  --color-bg-400: #3b82f6;
+  --color-bg-500: #334155;
+
+  --color-bg-gradiant-100: #1e3a5f;
+  --color-bg-gradiant-200: #0f172a;
+  --color-bg-gradiant-300: #3b82f6;
+  --color-bg-gradiant-400: #60a5fa;
+
+  --color-t-100: #f1f5f9;
+  --color-t-200: #94a3b8;
+  --color-t-300: #60a5fa;
+  --color-t-white: #fff;
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <title>border-radius-previewer</title>
+  </head>
+  <body
+    class="flex justify-center items-center bg-red-800 bg-linear-to-tl from-bg-gradiant-200 to-bg-gradiant-100 h-screen bg-no-repeat"
+  >
+    <main
+      class="bg-bg-100 flex flex-col gap-10 items-center p-10 rounded-3xl shadow-2xl/30 drop-shadow-bg-gradiant-200"
+    >
+      <div class="flex flex-col gap-2">
+        <h1 class="text-t-100 text-[32px]">Border Radius Preview</h1>
+        <p class="text-t-200">
+          Adjust the slider to see the border radius in action
+        </p>
+      </div>
+
+      <div
+        class="bg-bg-200 flex justify-center items-center p-15 w-130 rounded-2xl"
+      >
+        <div
+        id="borderRadids"
+          class="bg-linear-to-bl from-bg-gradiant-300 to-bg-gradiant-400 w-50 h-50"
+        ></div>
+      </div>
+
+      <div class="flex flex-col gap-3 w-full">
+        <div class="flex justify-between">
+          <span class="text-[16px] text-t-100 font-semibold"
+            >Border Radius</span
+          >
+          <span class="text-[18px] text-t-300 font-semibold"
+            ><span id="rediuse">0</span> px</span
+          >
+        </div>
+        <input type="range" class="bg-bg-500 outline-none h-2 appearance-none  rounded-2xl" value="0" id="inputRediuse" min="0" max="100" />
+      </div>
+      <div class="flex flex-col gap-3 w-full ">
+        <span class="text-[18px] font-semibold text-t-100">CSS Code</span>
+        <div class="w-full flex justify-between bg-bg-300 py-4 p-5 items-center rounded-lg" >
+           <!-- <span class="text-t-300 text-[16px]" id="css">border-radius: <span id="number">1</span> px</span> -->
+           <code class="text-t-300 text-[16px]" id="css">border-radius: 0px</code>
+            <button type="button" id="Copy" class="px-5 py-2 bg-bg-400 rounded-lg">Copy</button>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
